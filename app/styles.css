@@ -1,0 +1,13 @@
+/*sidebar inputs select + date */
+[data-testid="stSidebar"] .stSelectbox div[data-baseweb="select"],
+[data-testid="stSidebar"] .stDateInput input {
+  border: 3px solid #3b414a !important;
+  border-radius: 11px !important;
+}
+/*alerts - errors - warnings */
+.stAlert > div {
+  background: #3b0d16 !important;
+  color: #fecdd3 !important;
+  border-left: 4px solid #f43f5e !important;
+  border-radius: 10px !important;
+}

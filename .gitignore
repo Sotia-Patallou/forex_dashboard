@@ -1,0 +1,10 @@
+
+
+# local overrides
+
+__pycache__/
+*.pyc
+.env
+.venv
+venv/
+.streamlit/
